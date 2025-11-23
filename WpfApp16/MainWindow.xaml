@@ -1,0 +1,145 @@
+﻿<Window x:Class="WpfApp16.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp16"
+        mc:Ignorable="d"
+        Title="Paint 3.0" Height="528.12" Width="980.933" WindowStartupLocation="CenterScreen" WindowState="Maximized" ResizeMode="NoResize">
+    <Grid Background="#FF181850">
+        <Canvas x:Name="can" MouseMove="Canvas_MouseMove" MouseDown="Can_MouseDown" Background="White" MouseUp="Can_MouseUp" MouseWheel="Can_MouseWheel" Margin="0,0,149.8,-0.2"  />
+        <TabControl HorizontalAlignment="Right" Width="150">
+            <TabItem Header="Tools" FontFamily="OCR-A BT">
+                <Grid Background="#FFF0F0F0" Margin="0,0,-0.4,-0.4">
+
+                    <Button Content="Save" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Width="106" Click="Button_Click_2"/>
+                    <Button Content="Eraser" HorizontalAlignment="Left" Margin="10,62,0,0" VerticalAlignment="Top" Width="106" Click="Button_Click" Height="22"/>
+                    <Button Content="Standard" HorizontalAlignment="Left" Margin="9,89,0,0" VerticalAlignment="Top" Width="107" Click="Button_Click_1" Height="24"/>
+                    <Button Content="Open" HorizontalAlignment="Left" Margin="10,36,0,0" VerticalAlignment="Top" Width="106" Click="Button_Click_3"/>
+                    <RadioButton Content="Magic" HorizontalAlignment="Left" Margin="9,128,0,0" VerticalAlignment="Top" Checked="RadioButton_Checked"/>
+                    <RadioButton Content="Square" HorizontalAlignment="Left" Margin="10,150,0,0" VerticalAlignment="Top" Checked="RadioButton_Checked"/>
+                    <RadioButton Content="Circle" HorizontalAlignment="Left" Margin="9,172,0,0" VerticalAlignment="Top" Checked="RadioButton_Checked"/>
+                    <Button Content="Clear" HorizontalAlignment="Left" Margin="9,369,0,0" VerticalAlignment="Top" Width="107" Click="Button_Click_4"/>
+                    <Button Content="Drawing text" Margin="10,335,29.2,0" VerticalAlignment="Top" Click="Button_Click_5"/>
+                    <TextBox x:Name="textb" HorizontalAlignment="Left" Height="23" Margin="10,307,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="106"/>
+                    <Button Content="Image" HorizontalAlignment="Left" Margin="10,266,0,0" VerticalAlignment="Top" Width="106" Click="Button_Click_7" Height="26" />
+
+                </Grid>
+            </TabItem>
+            <TabItem Header="Color" Margin="-1.6,-2,-2.2,1.4" FontFamily="OCR-A BT">
+                <Grid Background="#FFF0F0F0" Margin="0,0,1.4,-0.4">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Slider x:Name="sl" HorizontalAlignment="Left" Margin="2,427,0,0" VerticalAlignment="Top" Width="124" Minimum="5" Maximum="50" Value="1" Height="19"/>
+                    <Ellipse x:Name="Красная" Fill="Red" HorizontalAlignment="Left" Height="25" Margin="10,16,0,0" VerticalAlignment="Top" Width="26" MouseDown="Красная_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy" Fill="Yellow" HorizontalAlignment="Left" Height="25" Margin="41,16,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy1" Fill="Blue" HorizontalAlignment="Left" Height="25" Margin="71,16,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy1_MouseDown"/>
+                    <RadioButton Content="Волшебная пыль" HorizontalAlignment="Left" Margin="237,31,-111.6,0" VerticalAlignment="Top" Checked="RadioButton_Checked"/>
+                    <RadioButton Content="Квадратная" HorizontalAlignment="Left" Margin="237,62,-111.6,0" VerticalAlignment="Top" Checked="RadioButton_Checked"/>
+                    <RadioButton Content="Круглая" HorizontalAlignment="Left" Margin="237,99,-111.6,0" VerticalAlignment="Top" Checked="RadioButton_Checked"/>
+                    <RadioButton Content="Стандартная" HorizontalAlignment="Left" Margin="237,130,-111.6,0" VerticalAlignment="Top" Checked="RadioButton_Checked"/>
+                    <Ellipse x:Name="Красная_Copy2" Fill="DarkGreen" HorizontalAlignment="Left" Height="25" Margin="101,16,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy2_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy3" Fill="Pink" HorizontalAlignment="Left" Height="25" Margin="9,165,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy3_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy4" Fill="HotPink" HorizontalAlignment="Left" Height="25" Margin="9,135,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy4_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy5" Fill="Teal" HorizontalAlignment="Left" Height="25" Margin="71,46,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy5_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy6" Fill="Crimson" HorizontalAlignment="Left" Height="25" Margin="10,75,0,0" VerticalAlignment="Top" Width="26" MouseDown="Красная_Copy6_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy7" Fill="Brown" HorizontalAlignment="Left" Height="25" Margin="9,46,0,0" VerticalAlignment="Top" Width="26" MouseDown="Красная_Copy6_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy8" Fill="Chocolate" HorizontalAlignment="Left" Height="25" Margin="9,105,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy8_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy9" Fill="Orange" HorizontalAlignment="Left" Height="25" Margin="41,46,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy9_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy10" Fill="DarkGoldenrod" HorizontalAlignment="Left" Height="25" Margin="41,75,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy10_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy11" Fill="NavajoWhite" HorizontalAlignment="Left" Height="25" Margin="41,135,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy11_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy12" Fill="Khaki" HorizontalAlignment="Left" Height="25" Margin="41,165,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy12_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy13" Fill="Olive" HorizontalAlignment="Left" Height="25" Margin="41,105,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy13_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy14" Fill="GreenYellow" HorizontalAlignment="Left" Height="25" Margin="101,165,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy14_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy15" Fill="LawnGreen" HorizontalAlignment="Left" Height="25" Margin="101,75,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy15_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy16" Fill="DarkSeaGreen" HorizontalAlignment="Left" Height="25" Margin="101,135,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy16_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy17" Fill="ForestGreen" HorizontalAlignment="Left" Height="25" Margin="101,46,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy17_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy18" Fill="PaleGreen" Height="25" Margin="101,192,17.2,0" VerticalAlignment="Top" MouseDown="Красная_Copy18_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy19" Fill="MediumAquamarine" HorizontalAlignment="Left" Height="25" Margin="71,76,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy19_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy20" Fill="Turquoise" HorizontalAlignment="Left" Height="25" Margin="71,106,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy20_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy21" Fill="Aqua" HorizontalAlignment="Left" Height="25" Margin="71,136,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy21_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy22" Fill="LightBlue" HorizontalAlignment="Left" Height="25" Margin="71,165,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy22_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy23" Fill="Silver" HorizontalAlignment="Left" Height="25" Margin="40,222,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy23_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy24" Fill="DarkGray" HorizontalAlignment="Left" Height="25" Margin="71,222,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy24_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy25" Fill="LightGray" HorizontalAlignment="Left" Height="25" Margin="10,222,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy25_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy26" Fill="Gray" HorizontalAlignment="Left" Height="25" Margin="101,222,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy26_MouseDown"/>
+                    <Label Content="Thickness" HorizontalAlignment="Left" Margin="10,398,0,0" VerticalAlignment="Top" FontFamily="OCR-A BT"/>
+                    <Ellipse x:Name="Красная_Copy27" Fill="Purple" HorizontalAlignment="Left" Height="25" Margin="9,192,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy27_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy28" Fill="DarkKhaki" HorizontalAlignment="Left" Height="25" Margin="41,192,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy28_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy29" Fill="DeepSkyBlue" HorizontalAlignment="Left" Height="25" Margin="71,192,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy29_MouseDown"/>
+                    <Ellipse x:Name="Красная_Copy30" Fill="Lime" HorizontalAlignment="Left" Height="25" Margin="101,106,0,0" VerticalAlignment="Top" Width="25" MouseDown="Красная_Copy18_MouseDown"/>
+                    <Slider x:Name="a" Panel.ZIndex="4" HorizontalAlignment="Left" Margin="9,252,0,0" VerticalAlignment="Top" Width="116" ValueChanged="A_ValueChanged" Maximum="255"/>
+                    <Slider x:Name="r" Panel.ZIndex="4" HorizontalAlignment="Left" Margin="10,280,0,0" VerticalAlignment="Top" Width="116" ValueChanged="A_ValueChanged" Maximum="255"/>
+                    <Slider x:Name="g"  Panel.ZIndex="4" HorizontalAlignment="Left" Margin="10,309,0,0" VerticalAlignment="Top" Width="116" ValueChanged="A_ValueChanged" Maximum="255"/>
+                    <Slider x:Name="b"  Panel.ZIndex="4" HorizontalAlignment="Left" Margin="10,332,0,0" VerticalAlignment="Top" Width="116" ValueChanged="A_ValueChanged" Maximum="255"/>
+                    <TextBlock HorizontalAlignment="Left" Margin="53,202,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="24" Height="123" RenderTransformOrigin="0.5,0.5">
+                        <TextBlock.Background>
+                            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                                <GradientStop Color="Black" Offset="0"/>
+                                <GradientStop Color="White" Offset="1"/>
+                            </LinearGradientBrush>
+                        </TextBlock.Background>
+                        <TextBlock.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="89.957"/>
+                                <TranslateTransform/>
+                            </TransformGroup>
+                        </TextBlock.RenderTransform>
+                    </TextBlock>
+                    <TextBlock HorizontalAlignment="Left" Margin="53,230,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="24" Height="123" RenderTransformOrigin="0.5,0.5">
+                        <TextBlock.Background>
+                            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                                <GradientStop Color="Black" Offset="1"/>
+                                <GradientStop Color="Red"/>
+                            </LinearGradientBrush>
+                        </TextBlock.Background>
+                        <TextBlock.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="89.957"/>
+                                <TranslateTransform/>
+                            </TransformGroup>
+                        </TextBlock.RenderTransform>
+                    </TextBlock>
+                    <TextBlock HorizontalAlignment="Left" Margin="51,283,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="24" Height="123" RenderTransformOrigin="0.5,0.5">
+                        <TextBlock.Background>
+                            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                                <GradientStop Color="Black" Offset="1"/>
+                                <GradientStop Color="#FF00B9FF"/>
+                            </LinearGradientBrush>
+                        </TextBlock.Background>
+                        <TextBlock.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="89.957"/>
+                                <TranslateTransform/>
+                            </TransformGroup>
+                        </TextBlock.RenderTransform></TextBlock>
+                    <TextBlock HorizontalAlignment="Left" Margin="52,257,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="24" Height="123" RenderTransformOrigin="0.5,0.5">
+                        <TextBlock.Background>
+                            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                                <GradientStop Color="Black" Offset="1"/>
+                                <GradientStop Color="#FF00FF1C"/>
+                            </LinearGradientBrush>
+                        </TextBlock.Background>
+                        <TextBlock.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="90"/>
+                                <TranslateTransform/>
+                            </TransformGroup>
+                        </TextBlock.RenderTransform>
+                    </TextBlock>
+                    <TextBlock x:Name="tb" HorizontalAlignment="Left" Margin="2,365,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="33" Width="141"/>
+
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>
